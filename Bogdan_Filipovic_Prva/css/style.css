@@ -1,0 +1,6105 @@
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+
+    /* HEADER */
+
+.header {
+    width: 100%;
+    background: linear-gradient(90deg, #e93c1d, #ff7f00);
+    position: fixed;
+    z-index: 2;
+}
+
+.header_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 15px 0px;
+}
+
+.header_main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_logo img {
+    height: 60px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 35px;
+    padding-left: 160px;
+}
+
+.header_navigacija ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+    display: block;
+}
+
+.header_navigacija ul li ul.dropdown li {
+    display: block;
+    padding: 5px 0;
+}
+
+.header_navigacija ul li ul.dropdown {
+    width: 180px;
+    background: white;
+    position: absolute;
+    z-index: 999;
+    display: none;
+    border-radius: 5px;
+}
+
+ul.dropdown a:hover {
+    background-color: #e6e7e880;
+}
+
+.header_navigacija ul li:hover ul.dropdown {
+    display: block;
+}
+
+ul.dropdown li a {
+    color: black;
+    padding: 5px 10px;
+}
+
+.masterchef_logo {
+    margin-left: 35px;
+}
+
+.masterchef_logo img {
+    filter: brightness(0) invert(1);
+    height: 40px;
+    padding-top: 5px;
+}
+
+.search {
+    margin-left: 35px;
+}
+
+.search img {
+    padding-top: 5px;
+}
+
+.menu_header {
+    display: none;
+}
+
+    /* MAIN */
+
+/* 1. STRANA - POCETNA */
+
+.social_box_container {
+    width: 1235px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.social_box {
+    position: absolute;
+    z-index: 1;
+    top: 130px;
+    padding: 4px 4px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.social_box p {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 8px;
+}
+
+.drustvene_mreze a {
+    margin-right: 4px;
+}
+
+.drustvene_mreze img {
+    filter: contrast(100%) invert(100%); 
+}
+
+.naslovna {
+    position: relative;
+    background-size: cover;
+}
+
+.naslovna img {
+    display: block;
+    width: 100%;
+}
+
+.naslovna_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.naslov {
+    position: absolute;
+    width: 1235px;
+    bottom: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.naslov p {
+    color: white;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 11px;
+    margin-bottom: 13px;
+}
+
+.naslov a {
+    text-decoration: none;
+    text-align: center;
+}
+
+.naslov h2 {
+    color: white;
+    line-height: 60px;
+    letter-spacing: 2px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.dots {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+  
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+  
+.dot:hover {
+    background-color: white;
+}
+
+.overlay {
+    background-image: linear-gradient(#0000 30%, #231f20);
+    position: absolute;
+    inset: 0%;
+}
+
+.najnovije {
+    background-color: #231f20;
+    width: 100%;
+    height: 420px;
+}
+
+.najnovije_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 40px;  
+    padding-bottom: 20px;
+}
+
+.najnovije_container a {
+    text-decoration: none;
+}
+
+.najnovije_container h3 {
+    font-size: 22px;
+    color: white;
+    font-weight: 500;
+    padding-bottom: 16px;
+}
+
+.najnovije_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.s1, .s2, .s3, .s4, .s5 {
+    width: 230px;
+}
+
+.s1 img, .s2 img, .s3 img, .s4 img, .s5 img {
+    width: 100%;
+}
+
+.tekst_s1 p, .tekst_s2 p, .tekst_s3 p, .tekst_s4 p, .tekst_s5 p {
+    position: absolute;
+    top: 47%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.s1 h4, .s2 h4, .s3 h4, .s4 h4, .s5 h4 {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    width: 230px;
+    margin-bottom: 45px;
+    margin-top: 20px;
+}
+
+.tanka_linija {
+    background-color: #e93c1d;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 1px;
+    margin-bottom: 220px; 
+    display: flex;
+}
+  
+.deblja_linija {
+    background-color: #e93c1d;
+    width: 50%;
+    height: 4px;
+}
+
+.aktuelno_responsive_992 {
+    display: none;
+}
+
+.aktuelno {
+    background-color: white;
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 60px;
+    padding-bottom: 100px;
+}
+
+.aktuelno_container_1 {
+    display: flex;
+    gap: 30px;
+}
+
+.aktuelno h2 {
+    font-size: 23px;
+    color: black;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.aktuelno_1, .aktuelno_2, .aktuelno_3 {
+    position: relative;
+}
+
+.aktuelno_1 a, .aktuelno_2 a, .aktuelno_3 a {
+    text-decoration: none;
+}
+
+.aktuelno_1 img {
+    width: 600px;
+    height: 400px;
+    background-size: cover;
+}
+
+.aktuelno_1 p {
+    position: absolute;
+    top: 50%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.aktuelno_1 h4 {
+    font-size: 28px;
+    color: black;
+    width: 600px;
+    margin-top: 13px;
+    font-weight: 600;
+    margin-bottom: 100px;
+}
+
+.aktuelno_container_2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.aktuelno_2 img, .aktuelno_3 img {
+    width: 292px;
+    height: 190px;
+    background-size: cover;
+}
+
+.p_1 {
+    position: absolute;
+    top: 43%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.p_2 {
+    position: absolute;
+    top: 51%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap; 
+}
+
+.aktuelno_2 h4, .aktuelno_3 h4 {
+    width: 292px;
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    margin-top: 13px;
+    margin-bottom: 13px;
+}
+
+.aktuelno_container_3 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aktuelno_3 p {
+    position: absolute;
+    top: 43%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.masterchef_banner {
+    position: relative;
+    background-size: cover;
+}
+
+.masterchef_banner .responsive_1_img {
+    display: none;
+}
+
+.masterchef_banner img {
+    width: 100%;
+    display: block;
+}
+
+.masterchef_banner_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.masterchef_banner_main {
+    position: absolute;
+    width: 1235px;
+    top: 55%;
+}
+
+.masterchef_banner_main p {
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    background-color: #231f2080;
+    width: 40%;
+    margin-bottom: 50px;
+}
+
+.masterchef_banner_main a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border: 1px solid white;
+    background-color: #231f2080;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.zanimljivosti_astro_showbiz {
+    padding: 60px 0;
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.zanimljivosti_astro_showbiz_container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.zanimljivosti_naslov, .astro_naslov, .showbiz_naslov {
+    margin-bottom: 16px;
+}
+
+.zanimljivosti_naslov a, .astro_naslov a, .showbiz_naslov a {
+    text-decoration: none;
+}
+
+.zanimljivosti_naslov h4, .astro_naslov h4, .showbiz_naslov h4 {
+    margin-bottom: 12px;
+    color: black;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.zanimljivosti_naslov p, .astro_naslov p, .showbiz_naslov p {
+    color: #ee4423;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.zanimljivost_1 a, .zanimljivost_2 a, .zanimljivost_3 a, .astro1 a, .astro2 a, .astro3 a, .showbiz_1 a, .showbiz_2 a, .showbiz_3 a {
+    text-decoration: none;
+}
+
+.zanimljivost_1, .astro1, .showbiz_1 {
+    position: relative;
+}
+
+.zanimljivost_1 img, .astro1 img, .showbiz_1 img {
+    width: 372px;
+    height: 250px;
+    background-size: cover;
+}
+
+.zanimljivost_1 p, .astro1 p, .showbiz_1 p {
+    position: absolute;
+    top: 60%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.zanimljivost_1 h5, .astro1 h5, .showbiz_1 h5 {
+    margin-top: 13px;
+    font-size: 20px;
+    font-weight: 600;
+    width: 372px;
+    height: 120px;
+    color: black;
+}
+
+.zanimljivosti hr, .astro hr, .showbiz hr {
+    width: 372px;
+    background-color: #fdbd10;
+    margin: 20px 0;
+    height: 2px;
+}
+
+.zanimljivost_2, .zanimljivost_3, .astro2, .astro3, .showbiz_2, .showbiz_3 {
+    width: 372px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.zanimljivost_2 img, .zanimljivost_3 img, .astro2 img, .astro3 img, .showbiz_2 img, .showbiz_3 img {
+    width: 132px;
+    height: 132px;
+}
+
+.zanimljivost_2_naslov span, .zanimljivost_3_naslov span, .astro_2_naslov span, .astro_3_naslov span, .showbiz_2_naslov span, .showbiz_3_naslov span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.zanimljivost_2_naslov h5, .zanimljivost_3_naslov h5, .astro_2_naslov h5, .astro_3_naslov h5, .showbiz_2_naslov h5, .showbiz_3_naslov h5 {
+    font-size: 13px;
+    color: black;
+    font-weight: 600;
+    margin-top: 13px;
+}
+
+.vertikalna_linija {
+    width: 1px;
+    height: 100%;        
+    background-color: #fdbd10;
+    margin-left: 30px;
+}
+
+.ako_ste_propustili {
+    background: linear-gradient(232deg, #fdbd10 2.66%, #ee4423 72.13%);
+    width: 100%;
+    height: 420px;
+}
+
+.ako_ste_propustili_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 40px;  
+    padding-bottom: 20px;
+}
+
+.ako_ste_propustili_container a {
+    text-decoration: none;
+}
+
+.ako_ste_propustili_container h3 {
+    font-size: 22px;
+    color: white;
+    font-weight: 500;
+    padding-bottom: 16px;
+}
+
+.ako_ste_propustili_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.s1, .s2, .s3, .s4, .s5 {
+    width: 230px;
+}
+
+.s1 img, .s2 img, .s3 img, .s4 img, .s5 img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.s1 h4, .s2 h4, .s3 h4, .s4 h4, .s5 h4 {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    width: 220px;
+    margin-bottom: 45px;
+    margin-top: 20px;
+}
+
+.tekst_s1 p, .tekst_s2 p, .tekst_s3 p, .tekst_s4 p, .tekst_s5 p {
+    position: absolute;
+    top: 47%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.ako_ste_propustili_tanka_linija {
+    background-color: #fdbd10;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 1px;
+    margin-bottom: 220px;
+    display: flex;
+}
+  
+.ako_ste_propustili_deblja_linija {
+    background-color: #fdbd10;
+    width: 50%;
+    height: 4px;
+}
+
+.horoskop {
+    width: 100%;
+    background-color: white;
+}
+
+.horoskop_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 25px;
+}
+
+.horoskop_container h2 {
+    font-size: 23px;
+    color: black;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.horoskop_container a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-weight: normal;
+    padding-top: 15px;
+}
+
+.horoskop_znakovi {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.horoskop_znakovi h6 {
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+.igrasudbine_banner {
+    position: relative;
+    background-size: cover;
+}
+
+.igrasudbine_banner .responsive_1_img_is {
+    display: none;
+}
+
+.igrasudbine_banner img {
+    width: 100%;
+    display: block;
+}
+
+.igrasudbine_banner_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.igrasudbine_banner_main {
+    position: absolute;
+    width: 1235px;
+    top: 5%;
+}
+
+.igrasudbine_banner_main p {
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    background-color: #231f2080;
+    width: 40%;
+    margin-bottom: 50px;
+}
+
+.igrasudbine_banner_main a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border: 1px solid white;
+    background-color: #231f2080;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* 2. STRANA - EMISIJA */
+
+.main_2 {
+    background-color: #231f20;
+    width: 100%;
+}
+
+.main_container_2 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 200px;
+    padding-bottom: 70px;
+}
+
+.main_container_2 h2 {
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.emisije {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 23px;
+}
+
+.emisija {
+    margin-bottom: 45px;
+    margin-right: 11px;
+}
+
+.emisija img {
+    width: 100%;
+}
+
+.emisija a {
+    text-decoration: none;
+}
+
+.emisija h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.emisija p {
+    font-size: 12px;
+    color: #fdbd10;
+}
+
+/* 3. STRANA - FILM */
+
+.main_3 {
+    background-color: #231f20;
+}
+
+.main_container_3 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 200px;
+    padding-bottom: 70px;
+}
+
+.main_container_3 h2 {
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.filmovi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 23px;
+}
+
+.film {
+    margin-bottom: 45px;
+    margin-right: 11px;
+}
+
+.film img {
+    width: 100%;
+}
+
+.film a {
+    text-decoration: none;
+}
+
+.film h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.film p {
+    font-size: 12px;
+    color: #fdbd10;
+}
+
+/* 4. STRANA - SERIJA */
+
+.main_4 {
+    background-color: #231f20;
+}
+
+.main_container_4 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 200px;
+    padding-bottom: 70px;
+}
+
+.main_container_4 h2 {
+    font-size: 30px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.serije {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 23px;
+}
+
+.serija {
+    margin-bottom: 45px;
+    margin-right: 11px;
+}
+
+.serija img {
+    width: 100%;
+}
+
+.serija a {
+    text-decoration: none;
+}
+
+.serija h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.serija p {
+    font-size: 12px;
+    color: #fdbd10;
+}
+
+/* 5. STRANA - MASTERCHEF EMISIJA */
+
+.masterchef_naslovna {
+    position: relative;
+    background-size: cover;
+}
+
+.masterchef_naslovna img {
+    width: 100%;
+    display: block;
+}
+
+.masterchef_naslovna_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.masterchef_naslov {
+    position: absolute;
+    top: 60%;
+    z-index: 1;
+    width: 1235px;
+}
+
+.p1 {
+    padding: 10px;
+    margin-bottom: 30px;
+    width: 32%;
+    background: #231f2080;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.p2 {
+    padding: 10px;
+    margin-bottom: 30px;
+    width: 40%;
+    background: #231f2080;
+    color: white;
+    font-size: 14px;
+}
+
+.p2 a {
+    font-size: 14px;
+    color: #fdbd10;
+    text-decoration: none;
+}
+
+.gledaj_odmah {
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    background-color: #231f2080;
+}
+
+.main_container_5 {
+    background-color: #231f20;
+}
+
+.masterchef_main {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.menu {
+    padding: 60px 0px;
+}
+
+.menu ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.menu a {
+    text-decoration: none;
+    margin-right: 64px;
+    padding-bottom: 6px;
+    color: white;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.procitaj_container {
+    margin-bottom: 42px;
+}
+
+.procitaj_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.procitaj_naslov h4 {
+    font-size: 23px;
+    color: white;
+    font-weight: 500;
+}
+
+.procitaj_naslov a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.procitaj_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.procitaj_slika {
+    width: 290px;
+}
+
+.procitaj_slika img {
+    width: 100%;
+}
+
+.procitaj_slika a {
+    text-decoration: none;
+}
+
+.procitaj_tekst p {
+    position: absolute;
+    top: 46%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.procitaj_tekst h5 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    width: 290px;
+    margin-bottom: 45px;
+    margin-top: 20px;
+}
+
+.procitaj_hr {
+    display: none;
+}
+
+.pogledaj_sve {
+    display: none;
+}
+
+.gledaj_container {
+    margin-bottom: 42px;
+}
+
+.gledaj_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.gledaj_naslov h4 {
+    font-size: 23px;
+    color: white;
+    font-weight: 500;
+}
+
+.gledaj_naslov a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.gledaj_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.gledaj_slika {
+    width: 290px;
+}
+
+.gledaj_slika img {
+    width: 100%;
+}
+
+.gledaj_slika a {
+    text-decoration: none;
+}
+
+.gledaj_tekst p {
+    position: absolute;
+    top: 57%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.gledaj_tekst h5 {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    width: 290px;
+    margin-bottom: 45px;
+    margin-top: 20px;
+}
+
+.najave_container {
+    margin-bottom: 42px;
+}
+
+.najave_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.najave_naslov h4 {
+    font-size: 23px;
+    color: white;
+    font-weight: 500;
+}
+
+.najave_naslov a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.najave_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.najave_slika {
+    width: 290px;
+}
+
+.najave_slika img {
+    width: 100%;
+}
+
+.najave_slika a {
+    text-decoration: none;
+}
+
+.najave_tekst p {
+    position: absolute;
+    top: 43%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.najave_tekst h5 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    width: 290px;
+    margin-bottom: 45px;
+    margin-top: 20px;
+}
+
+.o_emisiji h4 {
+    font-size: 23px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.o_emisiji p {
+    color: white;
+    font-size: 14px;
+}
+
+.o_emisiji a {
+    text-decoration-color: #ee4423;
+    color: #ee4423;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.sudije {
+    margin-top: 200px;
+}
+
+.sudije_container h4 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    font-size: 23px;
+    color: white;
+    font-weight: 500;
+}
+
+.sudije_main {
+    display: flex;
+}
+
+.sudija {
+    padding: 0 48px;
+    margin-bottom: 25px;
+}
+
+.sudija img {
+    border-radius: 100%;
+    width: 100%;
+    border: 2px solid white;
+}
+
+.sudija h5 {
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 7px;
+}
+
+.sudija p {
+    color: #ee4423;
+    font-size: 14px;
+    text-align: center;
+}
+
+.mozda_vas_zanima {
+    padding-bottom: 100px;
+    margin-top: 100px;
+}
+
+.mozda_vas_zanima h4 {
+    color: white;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.mozda_vas_zanima_slike {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.mozda_vas_zanima_slike img {
+    width: 240px;
+}
+
+/* 6. STRANA - KONTAKT */
+
+.kontakt_container {
+    width: 1235px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.kontakt_adresa {
+    color: #ee4423;
+    font-size: 14px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.kontakt_telefon, .fax {
+    margin-top: 39px;
+    margin-bottom: 16px;
+    color: #ee4423;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.kontakt_info h6 {
+    color: #231f20;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+iframe {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.kontakt_forma {
+    width: 65%;
+}
+
+.kontakt_forma h1 {
+    color: #8b8a8a;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.kontakt_forma {
+    background-color: #e6e7e880;
+    margin: 50px 0;
+}
+
+.kontakt_forma h1 {
+    text-align: center;
+}
+
+form {
+    width: 85%;
+    margin: auto;
+}
+
+.prvi_deo, .drugi_deo, .treci_deo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.prvi_deo ::placeholder {
+    color: black;
+}
+
+.prvi_deo input {
+    width: 48%;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    border: 0;
+}
+
+.drugi_deo ::placeholder {
+    color: black;
+}
+
+.drugi_deo input {
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    border: 0;
+}
+
+.treci_deo ::placeholder {
+    color: black;
+}
+
+.treci_deo input {
+    width: 100%;
+    padding: 10px 20px 70px 20px;
+    margin-bottom: 30px;
+    border: 0;
+}
+
+.cetvrti_deo {
+    display: flex;
+    gap: 10px;
+    color: #231f20;
+    width: 29%;
+}
+
+.cetvrti_deo input {
+    accent-color: #ee4423;
+}
+
+.cetvrti_deo p {
+    font-size: 12px;
+}
+
+.cetvrti_deo a {
+    color: #231f20;
+}
+
+.peti_deo {
+    margin: 50px 0;
+}
+
+.peti_deo button {
+    background-color: #ee4423;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    width: 29%;
+    text-transform: uppercase;
+    font-weight: 500;
+    border: 0;
+}
+
+/* 7. STRANA - NAJAVA */
+
+.main_7 {
+    padding-top: 170px;
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.main_7 h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.najava_1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 42px;
+}
+
+.najava_1 img {
+    width: 680px;
+    height: 450px;
+}
+
+.najava_1_tekst {
+    padding-top: 10px;
+}
+
+.najava_1_tekst a {
+    text-decoration: none;
+}
+
+.najava_1_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.najava_1_tekst h2 {
+    font-size: 36px;
+    color: black;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.najava_1_tekst p {
+    font-size: 18px;
+    color: #231f20;
+}
+
+.hr1 {
+    width: 100%;
+    height: 2px;
+    margin: 35px 0;
+    background-color: #fdbd10;
+}
+
+.main_najava_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.najava_2 {
+    display: flex;
+    gap: 36px;
+    width: 912px;
+    padding-right: 70px;
+}
+
+.najava_2 img {
+    width: 292px;
+    height: 200px;
+}
+
+.najava_2_tekst a {
+    text-decoration: none;
+}
+
+.najava_2_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.najava_2_tekst h4 {
+    font-size: 23px;
+    color: black;
+    margin-top: 13px;
+    font-weight: 600;
+}
+
+.hr2 {
+    width: 912px;
+    height: 2px;
+    margin: 35px 0;
+    background-color: #fdbd10;
+}
+
+.paginacija {
+    width: 912px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.paginacija ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+}
+
+.paginacija a {
+    text-decoration: none;
+    font-size: 18px;
+    color:#231f20;
+    font-weight: 600;
+    padding: 4px 13px;
+}
+
+.paginacija li :hover {
+    color: white;
+    background: linear-gradient(90deg, #e93c1d, #ff7f00);
+    border-radius: 10%;
+}
+
+.horoskop_oglas_container {
+    border: 1px solid #fdbd10;
+    height: 500px;
+}
+
+.horoskop_oglas {
+    padding: 25px;
+}
+
+.horoskop_oglas_naslov a {
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    font-weight: 600;
+}
+
+.horoskop_oglas_hr {
+    margin-top: 15px;
+    margin-bottom: 25px;
+    width: 100%;
+    height: 2px;
+    background-color: #fdbd10;
+}
+
+.horoskop_oglas_main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.horoskop_oglas_main a {
+    text-decoration: none;
+}
+
+.horoskop_oglas_main p {
+    color: black;
+    font-size: 22px;
+}
+
+.horoskop_oglas_main img {
+    width: 85px;
+}
+
+.horoskop_oglas_main_naslov a {
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+
+.horoskop_oglas_tekst a {
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+/* 8. STRANA - IMPRESUM SAJTA */
+
+.main_8 {
+    width: 100%;
+}
+
+.main_container_8 {
+    width: 900px;
+    margin: 0 auto;
+    padding-top: 200px;
+    padding-bottom: 80px;
+}
+
+.main_container_8 h1 {
+    margin-bottom: 43px;
+    font-size: 40px;
+    color: #231f20;
+}
+
+.main_container_8 p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #231f20;
+}
+
+.main_container_8 a {
+    text-decoration: none;
+    color: #ee4423;
+}
+
+/* 9. STRANA - HOROSKOP */
+
+.main_9 {
+    padding-top: 200px;
+}
+
+.gore_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.gore_container h1 {
+    color: #231f20;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    width: 912px;
+}
+
+.gore_menu {
+    width: 912px;
+    display: flex;
+    margin-bottom: 26px;
+}
+
+.gore_menu img {
+    width: 120px;
+}
+
+.gore_menu ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    background: linear-gradient(90deg, white, #f7d7cd);
+    padding: 0 16px;
+}
+
+.gore_menu li {
+    padding: 8px 14px;
+    text-align: center;
+}
+
+.gore_menu ul :hover {
+    background-color: white;
+}
+
+.gore_menu a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    color: black;
+}
+
+.gore_container p {
+    color: #231f20;
+    font-size: 16px;
+    margin-bottom: 100px;
+    width: 912px;
+}
+
+.centar_container {
+    width: 100%;
+    background-color: #fbebe6;
+    margin-bottom: 60px;
+}
+
+.centar_menu {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+.centar_menu h2 {
+    font-size: 22px;
+    color: black;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.znakovi a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    padding-top: 15px;
+} 
+
+.znakovi {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.znakovi h6 {
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.dole_container {
+    width: 1235px;
+    margin: 0 auto;
+    margin-bottom: 60px;
+}
+
+.dole_naslov {
+    width: 912px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.dole_naslov h2 {
+    font-size: 22px;
+    color: black;
+    font-weight: 600;
+}
+
+.dole_naslov a {
+    text-decoration: none;
+    color: #ee4423;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.astro_container_1 {
+    width: 912px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.astro_1, .astro_2, .astro_3 {
+    position: relative;
+}
+
+.astro_1 a, .astro_2 a, .astro_3 a { 
+    text-decoration: none;
+}
+
+.astro_1 img {
+    width: 600px;
+    height: 400px;
+    background-size: cover;
+}
+
+.astro_1 p {
+    position: absolute;
+    top: 60%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.astro_1 h4 {
+    font-size: 28px;
+    color: black;
+    width: 600px;
+    margin-top: 13px;
+    font-weight: 600;
+}
+
+.astro_2 img, .astro_3 img {
+    width: 287px;
+    height: 194px;
+    background-size: cover;
+}
+
+.p_astro1 {
+    position: absolute;
+    top: 60%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap; 
+}
+
+.p_astro2 {
+    position: absolute;
+    top: 66%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap; 
+}
+
+.astro_2 h4, .astro_3 h4 {
+    color: black;
+    width: 287px;
+    margin-bottom: 40px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 13px;
+}
+
+.astro_container_3 {
+    width: 912px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.astro_3 p {
+    position: absolute;
+    top: 46%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+/* 10. STRANA - IGRA SUDBINE */
+
+.igra_sudbine_naslovna {
+    position: relative;
+    background-size: cover;
+}
+
+.igra_sudbine_naslovna img {
+    width: 100%;
+    display: block;
+}
+
+.igra_sudbine_naslovna_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.igra_sudbine_naslov {
+    position: absolute;
+    top: 65%;
+    z-index: 1;
+    width: 1235px;
+}
+
+.p1_igra_sudbine {
+    padding: 10px;
+    margin-bottom: 30px;
+    width: 32%;
+    background: #231f2080;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.p2_igra_sudbine {
+    padding: 10px;
+    margin-bottom: 30px;
+    width: 40%;
+    background: #231f2080;
+    color: white;
+    font-size: 14px;
+}
+
+.p2_igra_sudbine a {
+    font-size: 14px;
+    color: #fdbd10;
+    text-decoration: none;
+}
+
+.main_igra_sudbine_container {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.igra_sudbine_menu {
+    padding: 60px 0;
+}
+
+.igra_sudbine_menu ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.igra_sudbine_menu a {
+    text-decoration: none;
+    font-size: 17px;
+    margin-right: 64px;
+    padding-bottom: 6px;
+    color: black;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.igra_sudbine_procitaj_container {
+    margin-bottom: 60px;
+}
+
+.igra_sudbine_gledaj_container {
+    margin-bottom: 35px;
+}
+
+.igra_sudbine_najave_container {
+    margin-bottom: 42px;
+}
+
+.igra_sudbine_procitaj_naslov, .igra_sudbine_gledaj_naslov, .igra_sudbine_najave_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.igra_sudbine_procitaj_naslov h4, .igra_sudbine_gledaj_naslov h4, .igra_sudbine_najave_naslov h4 {
+    font-size: 23px;
+    color: #231f20;
+    font-weight: 600;
+}
+
+.igra_sudbine_procitaj_naslov a, .igra_sudbine_gledaj_naslov a, .igra_sudbine_najave_naslov a {
+    text-decoration: none;
+    color: #ee4423;
+    font-size: 14px;
+}
+
+.igra_sudbine_procitaj_slike, .igra_sudbine_gledaj_slike, .igra_sudbine_najave_slike, .igra_sudbine_ostale_epizode {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.igra_sudbine_procitaj_slika, .igra_sudbine_gledaj_slika, .igra_sudbine_najave_slika, .epizoda {
+    width: 290px;
+}
+
+.igra_sudbine_procitaj_slika img, .igra_sudbine_gledaj_slika img, .igra_sudbine_najave_slika img, .epizoda img {
+    width: 100%;
+}
+
+.igra_sudbine_procitaj_slika a, .igra_sudbine_gledaj_slika a, .igra_sudbine_najave_slika a, .epizoda a {
+    text-decoration: none;
+}
+
+.igra_sudbine_procitaj_tekst p {
+    position: absolute;
+    top: 54%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.igra_sudbine_gledaj_tekst p {
+    position: absolute;
+    top: 70%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.igra_sudbine_najave_tekst p {
+    position: absolute;
+    top: 54%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.igra_sudbine_procitaj_tekst h5, .igra_sudbine_najave_tekst h5 {
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    width: 290px;
+    height: 108px;
+    margin-top: 15px;
+}
+
+.igra_sudbine_gledaj_tekst h5 {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    width: 290px;
+    margin-top: 15px;
+}
+
+.o_seriji {
+    margin-bottom: 180px;
+}
+
+.o_seriji h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #231f20;
+    margin-bottom: 5px;
+}
+
+.o_seriji p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #231f20;
+}
+
+.o_seriji a {
+    color: #ee4423;
+    font-size: 16px;
+}
+
+.igra_sudbine_mozda_vas_zanima {
+    padding-bottom: 200px;
+}
+
+.igra_sudbine_mozda_vas_zanima h4, .igra_sudbine_epizode_naslov h4 {
+    color: #231f20;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.igra_sudbine_mozda_vas_zanima_slike {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.igra_sudbine_mozda_vas_zanima_slike img {
+    width: 240px;
+}
+
+.igra_sudbine_epizode_container {
+    margin-bottom: 60px;
+}
+
+.igra_sudbine_epizode_glavna {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.igra_sudbine_epizode_glavna img {
+    width: 680px;
+    height: 400px;
+}
+
+.epizode_glavna_tekst {
+    padding-top: 30px;
+    padding-left: 40px;
+}
+
+.epizode_glavna_tekst a {
+    text-decoration: none;
+}
+
+.epizode_glavna_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.epizode_glavna_tekst h5 {
+    font-size: 36px;
+    color: black;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.epizode_glavna_tekst p {
+    font-size: 18px;
+    color: #231f20;
+}
+
+.epizoda_tekst p {
+    position: absolute;
+    top: 64%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.epizoda_tekst h5 {
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+    width: 290px;
+    margin-top: 15px;
+}
+
+.pogledaj_sve_is {
+    display: none;
+}
+
+/* 11. STRANA - VESTI */
+
+.vesti_container_1 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 170px;
+    padding-bottom: 30px;
+}
+
+.glavna_vest {
+    display: flex;
+    justify-content: space-between;
+    gap: 43px;
+    margin-bottom: 20px;
+}
+
+.glavna_vest_tekst {
+    margin-top: 10px;
+}
+
+.glavna_vest img {
+    width: 680px;
+    height: 400px;
+}
+
+.glavna_vest_tekst a, .vest a {
+    text-decoration: none;
+}
+
+.glavna_vest_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.glavna_vest_tekst h2 {
+    font-size: 38px;
+    color: black;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.glavna_vest_tekst p {
+    font-size: 18px;
+    color: #231f20;
+}
+
+.ostale_vesti {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vest {
+    width: 290px;
+    position: relative;
+}
+
+.vest img {
+    width: 100%;
+    height: 196px;
+}
+
+.vest p {
+    position: absolute;
+    top: 56%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.ostale_vesti .hr2 {
+    display: none;
+}
+
+.vest h5 {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.vesti_container_2 {
+    width: 100%;
+    background: linear-gradient(90deg, #e7432c, #f0b217);
+    margin-bottom: 60px;
+}
+
+.vesti_zanimljivosti {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 45px;
+    padding-bottom: 36px;
+}
+
+.vesti_zanimljivosti_naslov h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.vesti_zanimljivosti_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.vesti_zanimljivosti_slike .hr2 {
+    display: none;
+}
+
+.vesti_zanimljivosti_slika a, .vesti_zanimljivosti_slika_1 a {
+    text-decoration: none;
+}
+
+.vesti_zanimljivosti_slika img, .vesti_zanimljivosti_slika_1 img {
+    width: 395px;
+    height: 265px;
+}
+
+.vesti_zanimljivosti_slika p, .vesti_zanimljivosti_slika_1 p {
+    position: absolute;
+    top: 63%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.vesti_zanimljivosti_slika h5, .vesti_zanimljivosti_slika_1 h5 {
+    width: 395px;
+    font-size: 18px;
+    color: white;
+    margin-top: 15px;
+}
+
+.vesti_container_3 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.showbiz_vesti {
+    width: 912px;
+}
+
+.showbiz_vesti_naslov {
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.showbiz_vesti_naslov h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: black;
+}
+
+.showbiz_vesti_naslov a {
+    text-decoration: none;
+    color: #ee4423;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.showbiz_vesti_container_1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.glavna_showbiz_vest, .showbiz_vest_2, .showbiz_vest_3 {
+    position: relative;
+}
+
+.glavna_showbiz_vest a, .showbiz_vest_2 a, .showbiz_vest_3 a {
+    text-decoration: none;
+}
+
+.glavna_showbiz_vest img {
+    width: 600px;
+}
+
+.glavna_showbiz_vest p {
+    position: absolute;
+    top: 52.5%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.glavna_showbiz_vest h4 {
+    color: black;
+    font-size: 36px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.showbiz_vest_2 img, .showbiz_vest_3 img {
+    width: 290px;
+}
+
+.p1_showbiz {
+    position: absolute;
+    top: 53%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.p2_showbiz {
+    position: absolute;
+    top: 49%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.showbiz_vest_2 h5, .showbiz_vest_3 h5 {
+    color: black;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 15px;
+    width: 290px;
+    margin-bottom: 20px;
+}
+
+.showbiz_vesti_container_3 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.showbiz_vest_3 p {
+    position: absolute;
+    top: 47%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.vesti_container_4 {
+    background: linear-gradient(90deg, #e7432c, #f0b217);
+    width: 100%;
+    height: 420px;
+    margin-bottom: 60px;
+}
+
+.ako_ste_propustili_vesti_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 40px;  
+    padding-bottom: 20px;
+}
+
+.ako_ste_propustili_vesti_container a {
+    text-decoration: none;
+}
+
+.ako_ste_propustili_vesti_container h3 {
+    font-size: 22px;
+    color: white;
+    font-weight: 500;
+    padding-bottom: 16px;
+}
+
+.ako_ste_propustili_vesti_slike {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.ako_ste_propustili_slika {
+    width: 230px;
+}
+
+.ako_ste_propustili_slika  img {
+    width: 100%;
+}
+
+.ako_ste_propustili_slika h5 {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    width: 220px;
+    margin-bottom: 45px;
+    margin-top: 15px;
+}
+
+.ako_ste_propustili_tekst p {
+    position: absolute;
+    top: 39%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.vesti_container_5 {
+    width: 1235px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.info_zivot_astro, .ljubav_zdravlje_dom {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.info_naslov, .zivot_naslov, .astro_vesti_naslov, .ljubav_naslov, .zdravlje_naslov, .dom_naslov {
+    margin-bottom: 16px;
+}
+
+.info_naslov a, .zivot_naslov a, .astro_vesti_naslov a, .ljubav_naslov a, .zdravlje_naslov a, .dom_naslov a {
+    text-decoration: none;
+}
+
+.info_naslov h4, .zivot_naslov h4, .astro_vesti_naslov h4, .ljubav_naslov h4, .zdravlje_naslov h4, .dom_naslov h4 {
+    margin-bottom: 12px;
+    color: black;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.info_naslov p, .zivot_naslov p, .astro_vesti_naslov p, .ljubav_naslov p, .zdravlje_naslov p, .dom_naslov p {
+    color: #ee4423;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.info_1 a, .info_2 a, .info_3 a, .zivot_1 a, .zivot_2 a, .zivot_3 a, .astro_vesti_1 a, .astro_vesti_2 a, .astro_vesti_3 a, .ljubav_1 a, .ljubav_2 a, .ljubav_3 a, .zdravlje_1 a, .zdravlje_2 a, .zdravlje_3 a, .dom_1 a, .dom_2 a, .dom_3 a {
+    text-decoration: none;
+}
+
+.info_1, .zivot_1, .astro_vesti_1, .ljubav_1, .zdravlje_1, .dom_1 {
+    position: relative;
+}
+
+.info_1 img, .zivot_1 img, .astro_vesti_1 img, .ljubav_1 img, .zdravlje_1 img, .dom_1 img {
+    width: 372px;
+    height: 250px;
+    background-size: cover;
+}
+
+.info_1 p, .zivot_1 p, .astro_vesti_1 p, .ljubav_1 p, .zdravlje_1 p, .dom_1 p {
+    position: absolute;
+    top: 60%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.info_1 h4, .zivot_1 h4, .astro_vesti_1 h4, .ljubav_1 h4, .zdravlje_1 h4, .dom_1 h4 {
+    margin-top: 13px;
+    font-size: 18px;
+    font-weight: 600;
+    width: 372px;
+    height: 120px;
+    color: black;
+}
+
+.info hr, .zivot hr, .astro_vesti hr, .ljubav hr, .zivot hr, .dom hr {
+    width: 372px;
+    background-color: #fdbd10;
+    margin: 20px 0;
+    height: 2px;
+}
+
+.info_2, .info_3, .zivot_2, .zivot_3, .astro_vesti_2, .astro_vesti_3, .ljubav_2, .ljubav_3, .zdravlje_2, .zdravlje_3, .dom_2, .dom_3 {
+    width: 372px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.info_2 img, .info_3 img, .zivot_2 img, .zivot_3 img, .astro_vesti_2 img, .astro_vesti_3 img, .ljubav_2 img, .ljubav_3 img, .zdravlje_2 img, .zdravlje_3 img, .dom_2 img, .dom_3 img {
+    width: 132px;
+    height: 132px;
+}
+
+.info_2_naslov span, .info_3_naslov span, .zivot_2_naslov span, .zivot_3_naslov span, .astro_vesti_2_naslov span, .astro_vesti_3_naslov span, .ljubav_2_naslov span, .ljubav_3_naslov span, .zdravlje_2_naslov span, .zdravlje_3_naslov span, .dom_2_naslov span, .dom_3_naslov span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.info_2_naslov h5, .info_3_naslov h5, .zivot_2_naslov h5, .zivot_3_naslov h5, .astro_vesti_2_naslov h5, .astro_vesti_3_naslov h5, .ljubav_2_naslov h5, .ljubav_3_naslov h5, .zdravlje_2_naslov h5, .zdravlje_3_naslov h5, .dom_2_naslov h5, .dom_3_naslov h5 {
+    font-size: 13px;
+    color: black;
+    font-weight: 600;
+    margin-top: 13px;
+}
+
+.vesti_container_6 {
+    width: 100%;
+    background-color: #fbebe6;
+}
+
+.horoskop_vesti {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+.horoskop_vesti a {
+    text-decoration: none;
+}
+
+.horoskop_vesti h2 {
+    font-size: 22px;
+    color: black;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.vesti_container_8 {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.zdravlje_hr {
+    width: 372px;
+    height: 2px;
+    background-color: #fdbd10;
+}
+
+.vesti_container_9 {
+    width: 100%;
+    background-color: #e6e7e8;
+    margin-bottom: 20px;
+}
+
+.b92_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+.b92_logo {
+    width: 50px;
+    margin-bottom: 20px;
+}
+
+.b92_logo img {
+    width: 100%;
+}
+
+.b92_vesti {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vest {
+    width: 290px;
+    height: 330px;
+    position: relative;
+}
+
+.vest a {
+    text-decoration: none;
+}
+
+.vest p {
+    position: absolute;
+    top: 55%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.vest h3 {
+    color: black;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.masterchef_banner img {
+    display: block;
+}
+
+.masterchef_banner .mc_vesti_responsive_992 {
+    display: none;
+}
+
+/* 12. STRANA - MASTERCHEF RECEPTI */
+
+.main_recepti {
+    padding-top: 170px;
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.main_recepti h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.recept_1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 42px;
+}
+
+.recept_1 img {
+    width: 680px;
+    height: 450px;
+}
+
+.recept_1_tekst {
+    padding-top: 10px;
+}
+
+.recept_1_tekst a {
+    text-decoration: none;
+}
+
+.recept_1_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.recept_1_tekst h2 {
+    font-size: 39px;
+    color: black;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.recept_1_tekst p {
+    font-size: 18px;
+    color: #231f20;
+}
+
+.main_recepti_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.recept_2 {
+    display: flex;
+    gap: 36px;
+    width: 912px;
+    padding-right: 70px;
+}
+
+.recept_2 img {
+    width: 292px;
+    height: 200px;
+}
+
+.recept_2_tekst a {
+    text-decoration: none;
+}
+
+.recept_2_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.recept_2_tekst h4 {
+    font-size: 23px;
+    color: black;
+    margin-top: 13px;
+    font-weight: 600;
+}
+
+/* 13. STRANA - VIDEO */
+
+.video_vesti_container {
+    width: 100%;
+    background-color: #e6e7e880;
+    padding-top: 170px;
+    padding-bottom: 70px;
+}
+
+.video_vesti {
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.video_vesti_naslov h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #231f20;
+    margin-bottom: 30px;
+}
+
+.video_vesti_glavni {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.video_vesti_glavni a, .video_vesti_2 a, .igra_sudbine_video_naslov a, .igra_sudbine_video a, .igra_sudbine_video_tekst a, .jutro_video_tekst a, .jutro_video_naslov a, .masterchef_video_tekst a, .masterchef_video_naslov a, .izdaja_video_tekst a, .izdaja_video_naslov a, .exkluziv_video_tekst a, .exkluziv_video_naslov a {
+    text-decoration: none;
+}
+
+.video_vesti_glavni img {
+    width: 680px;
+}
+
+.video_vesti_glavni_tekst {
+    padding-top: 10px;
+}
+
+.video_vesti_glavni_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.video_vesti_glavni_tekst h3 {
+    font-size: 42px;
+    color: black;
+    margin-top: 13px;
+}
+
+.video_vesti_ostali {
+    display: flex;
+    justify-content: space-between;
+}
+
+.video_vesti_2 {
+    position: relative;
+}
+
+.video_vesti_2 img {
+    width: 290px;
+}
+
+.video_vesti_tekst p {
+    position: absolute;
+    top: 52%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.video_vesti_tekst h4 {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    width: 290px;
+}
+
+.igra_sudbine_video_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.igra_sudbine_video_naslov, .masterchef_video_naslov, .exkluziv_video_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.igra_sudbine_video_naslov h2, .masterchef_video_naslov h2, .exkluziv_video_naslov h2 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #231f20;
+}
+
+.igra_sudbine_video_naslov p, .masterchef_video_naslov p, .exkluziv_video_naslov p {
+    color: #ee4423;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.igra_sudbine_videi, .masterchef_videi, .exkluziv_videi {
+    display: flex;
+    justify-content: space-between;
+}
+
+.igra_sudbine_video, .masterchef_video, .exkluziv_video {
+    width: 397px;
+    position: relative;
+}
+
+.igra_sudbine_video img, .masterchef_video_img, .exkluziv_video img {
+    width: 100%;
+}
+
+.igra_sudbine_video_tekst p {
+    position: absolute;
+    top: 76%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.igra_sudbine_video_tekst h4, .masterchef_video_tekst h4, .exkluziv_video_tekst h4 {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+
+.jutro_video_container, .izdaja_video_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.jutro_video_naslov, .izdaja_video_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.jutro_video_naslov h2, .izdaja_video_naslov h2 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #231f20;
+}
+
+.jutro_video_naslov p, .izdaja_video_naslov p {
+    color: #ee4423;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.jutro_videi, .izdaja_videi {
+    display: flex;
+    justify-content: space-between;
+}
+
+.jutro_video, .izdaja_video {
+    width: 290px;
+    position: relative;
+}
+
+.jutro_video img, .izdaja_video img {
+    width: 100%;
+}
+
+.jutro_video_tekst p {
+    position: absolute;
+    top: 57%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.jutro_video_tekst h4, .izdaja_video_tekst h4 {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.masterchef_video_container, .exkluziv_video_container {
+    width: 1235px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.masterchef_video img, .exkluziv_video img {
+    width: 397px;
+}
+
+.masterchef_video_tekst p, .exkluziv_video_tekst p {
+    position: absolute;
+    top: 70%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.izdaja_video_tekst p {
+    position: absolute;
+    top: 70%;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #ee4423;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+/* 14. STRANA - O EMSIJI MASTERCHEF */
+
+.main_masterchef {
+    background-color: #231f20;
+}
+
+.o_emisiji_masterchef {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 200px;
+}
+
+.o_emisiji_logo img {
+    width: 270px;
+}
+
+.o_emisiji_tekst h3 {
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.o_emisiji_tekst p {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.o_emisiji_tekst img {
+    width: 915px;
+}
+
+.o_emisiji_tekst {
+    position: relative;
+}
+
+.playbutton2 img {
+    position: absolute;
+    top: 40%;
+    left: 44%;
+    width: 100px;
+    filter: brightness(0) invert(1);
+}
+
+.playbutton3 img {
+    position: absolute;
+    top: 17%;
+    left: 44%;
+    width: 100px;
+    filter: brightness(0) invert(1);
+}
+
+.playbutton1 img {
+    position: absolute;
+    width: 100px;
+    filter: brightness(0) invert(1);
+    top: 67%;
+    left: 44%;
+}
+
+/* 15. STRANA - SHOWBIZ */
+
+.main_showbizz {
+    padding-top: 170px;
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.main_showbizz h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.showbizz_1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 42px;
+}
+
+.showbizz_1 img {
+    width: 680px;
+    height: 450px;
+}
+
+.showbizz_1_tekst {
+    padding-top: 10px;
+}
+
+.showbizz_1_tekst a {
+    text-decoration: none;
+}
+
+.showbizz_1_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.showbizz_1_tekst h2 {
+    font-size: 35px;
+    color: black;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.showbizz_1_tekst p {
+    font-size: 18px;
+    color: #231f20;
+}
+
+.main_showbizz_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.showbizz_2 {
+    display: flex;
+    gap: 36px;
+    width: 912px;
+    padding-right: 70px;
+}
+
+.showbizz_2 img {
+    width: 292px;
+    height: 200px;
+}
+
+.showbizz_2_tekst a {
+    text-decoration: none;
+}
+
+.showbizz_2_tekst span {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #e93c1d;
+    border-radius: 5%;
+    padding: 5px 11px;
+    white-space: nowrap;
+}
+
+.showbizz_2_tekst h4 {
+    font-size: 23px;
+    color: black;
+    margin-top: 13px;
+    font-weight: 600;
+} 
+
+    /* REKLAME */
+
+.reklame {
+    width: 1235px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.reklame_naslov {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reklame_naslov img {
+    width: 100px;
+}
+
+.reklame_naslov h2 {
+    font-size: 20px;
+    color: black;
+}
+
+.reklame hr {
+    background-color: black;
+    width: 100%;
+    height: 2px;
+    margin: 0;
+}
+
+.reklame_container {
+    padding: 0 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 15px;
+    margin-bottom: 70px;
+}
+
+.reklama {
+    margin-bottom: 15px;
+    width: 340px;
+}
+
+.reklama a {
+    text-decoration: none;
+    color: #231f20;
+    font-weight: 400;
+}
+
+.reklama img{
+    width: 340px;
+}
+
+    /* FOOTER */
+
+.footer {
+    width: 100%;
+    background-color: #e5450b;
+}
+
+.footer_container {
+    padding-top: 36px;
+    padding-bottom: 27px;
+    width: 1235px;
+    margin: 0 auto;
+}
+
+.gornji_footer {
+    display: flex;
+    gap: 130px;
+}
+
+.footer_logo img {
+    height: 75px;
+    margin-bottom: 5em; 
+}
+
+.footer_navigacija_container {
+    display: flex;
+    gap: 129px;
+    text-wrap: nowrap;
+}
+
+.footer_navigacija_1 a, .footer_navigacija_2 a, .footer_navigacija_3 a {
+    color: white;
+    text-decoration: none; 
+    font-size: 14px;
+    list-style-type: none;
+}
+
+.footer_navigacija_1 li, .footer_navigacija_2 li, .footer_navigacija_3 li {
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+
+.drustvene_mreze_footer p {
+    font-size: 14px;
+    margin-bottom: 14px;
+    color: white;
+}
+
+.drustvene_mreze_footer ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.drustvene_mreze_footer li {
+    list-style-type: none;
+    border: 1px solid white;
+    border-radius: 15%;
+}
+
+.drustvene_mreze_footer a {
+    padding: 5px; 
+    display: flex;
+    align-items: center;
+}
+
+.drustvene_mreze_footer img {
+    filter: contrast(100%) invert(100%); 
+}
+
+hr {
+    border: none;
+    border-top: 1px solid white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.footer_responsive_hr {
+    display: none;
+}
+
+.donji_footer { 
+    text-align: center;
+    font-size: 11px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer_navigacija_responsive {
+    display: none;
+}
+
+    /* RESPONSIVE DESIGN */
+
+@media only screen and (max-width: 992px) {
+
+    /* HEADER */
+
+    .header_navigacija {
+        display: none;
+    }
+
+    .masterchef_logo {
+        display: none;
+    }
+
+    .header_container {
+        width: 100%;
+        height: 60px;
+        padding: 0;
+    }
+
+    .header_main {
+        width: 720px;
+        margin: 0 auto;
+        height: 60px;
+        padding-top: 5px;
+    }
+    
+    .header_menu_container {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .menu_header {
+        display: block;
+    }
+
+    .menu_header img {
+        padding-top: 5px;
+    }
+
+    .header_logo img {
+        height: 40px;
+    }
+
+    .menu_header ul.menu_dropdown li {
+        display: block;
+        padding: 5px 0;
+    }
+
+    .menu_header ul.menu_dropdown {
+        background: linear-gradient(200deg, #e93c1d, #ff7f00);
+        position: absolute;
+        z-index: 999;
+        display: none;
+    }
+
+    .menu_header:hover ul.menu_dropdown {
+        display: block;
+    }
+
+    .menu_dropdown {
+        width: 45%;
+        left: auto;
+        right: 0;
+        transform: translateX(0);
+        padding: 20px;
+    }
+
+    .dropdown_gore {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .dropdown_logo img {
+        height: 40px;
+        width: 70px;
+    }
+
+    .dropdown_centar li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    .hr_dropdown {
+        display: block;
+        background-color: #fdbd10;
+        height: 1px;
+        border: none;
+    }
+
+    .masterchef_dropdown img {
+        filter: brightness(0) invert(1);
+        height: 35px;
+        padding-top: 5px;
+    }
+
+    .dropdown_dole p {
+        color: white;
+        font-size: 13px;
+        margin-top: 20px;
+        font-weight: 300;
+    }
+
+    .dropdown_mreze img {
+        width: 22px;
+        height: 28px;
+        margin-right: 10px;
+        filter: contrast(100%) invert(100%);
+    }
+
+    .dropdown_centar ul li a {
+        display: block;
+    }
+
+    ul.dropdown_2 {
+        position: relative;
+        z-index: 999;
+        display: none;
+    }
+
+    .prva_kanali_dropdown:hover ul.dropdown_2, .vesti_dropdown:hover ul.dropdown_2 {
+        display: block;
+    }
+
+    ul.dropdown_2 li a {
+        color: white;
+    }
+
+    /* 1. STRANA - POCETNA */
+
+    .drustvene_mreze_footer p {
+        justify-self: center;
+        font-size: 13px;
+    }
+
+    .drustvene_mreze_footer ul {
+        justify-content: center;
+    }
+
+    .social_box_container {
+        width: 100%;
+        position: absolute;
+        right: 10px;
+        top: -45px;
+    }
+
+    .naslovna_container {
+        width: 100%;
+    }
+
+    .naslovna img {
+        height: 600px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .naslov {
+        width: 100%;
+        padding: 28px 30px 80px;
+        bottom: -50px;
+    }
+
+    .naslov p {
+        margin-bottom: 0;
+    }
+
+    .naslov h2 {
+        font-size: 24px;
+    }
+
+    .overlay {
+        background-image: linear-gradient(#0000 40%, #231f20);
+    }
+
+    .dots {
+        margin-top: 10px;
+    }
+
+    .najnovije {
+        overflow: hidden;
+        width: 720px;
+        margin: 0 auto;
+        height: 450px;
+    }
+
+    .najnovije_container {
+        width: 200%;
+    }
+
+    .najnovije_slike {
+        gap: 20px;
+    }
+
+    .tanka_linija {
+        width: 720px;
+    }
+
+    .deblja_linija {
+        width: 30%;
+    }
+
+    .najnovije_background {
+        background-color: #231f20;
+        width: 100%;
+    }
+
+    .s1, .s2, .s3, .s4, .s5 {
+        width: 275px;
+    }
+
+    .tekst_s1 p, .tekst_s2 p, .tekst_s3 p, .tekst_s4 p, .tekst_s5 p {
+        top: 51%;
+    }
+
+    .aktuelno {
+        display: none;
+    }
+
+    .aktuelno_responsive_992 {
+        display: block;
+        background-color: white;
+        width: 720px;
+        margin: 0 auto;
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+
+    .aktuelno_responsive_container_1 {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .aktuelno_responsive_992 h2 {
+        font-size: 23px;
+        color: black;
+        font-weight: 500;
+        margin-bottom: 16px;
+    }
+
+    .aktuelno_responsive_1, .aktuelno_responsive_2, .aktuelno_responsive_3, .aktuelno_responsive_4 {
+        position: relative;
+    }
+
+    .aktuelno_responsive_1 a, .aktuelno_responsive_2 a, .aktuelno_responsive_3 a, .aktuelno_responsive_4 a {
+        text-decoration: none;
+    }
+
+    .aktuelno_responsive_1 img {
+        width: 470px;
+        height: 340px;
+        background-size: cover;
+    }
+
+    .aktuelno_responsive_1 p {
+        position: absolute;
+        top: 53%;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        background-color: #e93c1d;
+        border-radius: 5%;
+        padding: 5px 11px;
+        white-space: nowrap;
+    }
+
+    .aktuelno_responsive_1 h4 {
+        font-size: 20px;
+        color: black;
+        width: 470px;
+        margin-top: 13px;
+        font-weight: 600;
+        margin-bottom: 100px;
+    }
+
+    .aktuelno_responsive_container_2 {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .aktuelno_responsive_2 img, .aktuelno_responsive_3 img, .aktuelno_responsive_4 img {
+        width: 220px;
+        height: 150px;
+        background-size: cover;
+    }
+
+    .p_1_responsive {
+        position: absolute;
+        top: 47%;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        background-color: #e93c1d;
+        border-radius: 5%;
+        padding: 5px 11px;
+        white-space: nowrap;
+    }
+
+    .p_2_responsive {
+        position: absolute;
+        top: 44%;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        background-color: #e93c1d;
+        border-radius: 5%;
+        padding: 5px 11px;
+        white-space: nowrap;
+    }
+
+    .aktuelno_responsive_2 h4, .aktuelno_responsive_3 h4, .aktuelno_responsive_4 h4 {
+        width: 220px;
+        font-size: 15px;
+        color: black;
+        font-weight: 600;
+        margin-top: 13px;
+    }
+
+    .aktuelno_responsive_container_3, .aktuelno_responsive_container_4 {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .aktuelno_responsive_3 img, .aktuelno_responsive_4 img {
+        margin-top: 20px;
+    }
+
+    .aktuelno_responsive_container_3 p {
+        position: absolute;
+        top: 50%;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        background-color: #e93c1d;
+        border-radius: 5%;
+        padding: 5px 11px;
+        white-space: nowrap;
+    }
+
+    .aktuelno_responsive_container_4 p {
+        position: absolute;
+        top: 47%;
+        color: white;
+        font-size: 12px;
+        font-weight: 500;
+        background-color: #e93c1d;
+        border-radius: 5%;
+        padding: 5px 11px;
+        white-space: nowrap;
+    }
+
+    .masterchef_banner .img_1 {
+        display: none;
+    }
+
+    .masterchef_banner .responsive_1_img {
+        display: block;
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    .masterchef_banner_main {
+        width: 100%;
+        margin-left: 140px;
+    }
+
+    .zanimljivosti_astro_showbiz {
+        width: 720px;
+        padding: 30px 0;
+    }
+
+    .zanimljivost_1 img, .astro1 img, .showbiz_1 img {
+        width: 229px;
+        height: 150px;
+    }
+
+    .zanimljivosti, .astro, .showbiz {
+        width: 229px;
+    }
+
+    .zanimljivosti_naslov h4, .astro_naslov h4, .showbiz_naslov h4 {
+        font-size: 21px;
+    }
+
+    .zanimljivosti_naslov p, .astro_naslov p, .showbiz_naslov p {
+        font-size: 14px;
+    }
+
+    .zanimljivost_1 h5, .astro1 h5, .showbiz_1 h5 {
+        font-size: 15px;
+        width: 229px;
+        height: 90px;
+        overflow: hidden;
+    }
+
+    .zanimljivost_1 p, .astro1 p, .showbiz_1 p {
+        top: 51%;
+    }
+
+    .zanimljivost_2, .zanimljivost_3, .astro2, .astro3, .showbiz_2, .showbiz_3 {
+        width: 229px;
+        height: 115px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        overflow: hidden;
+    }
+
+    .zanimljivost_2 img, .zanimljivost_3 img, .astro2 img, .astro3 img, .showbiz_2 img, .showbiz_3 img {
+        width: 105px;
+        height: 105px;
+        border-radius: 2%;
+    }
+
+    .vertikalna_linija {
+        margin-left: 8px;
+    }
+
+    .zanimljivosti hr, .astro hr, .showbiz hr {
+        display: block;
+        width: 229px;
+        background-color: #fdbd10;
+        margin: 20px 0;
+        height: 2px;
+    }
+
+    .ako_ste_propustili {
+        overflow: hidden;
+        width: 720px;
+        margin: 0 auto;
+        height: 450px;
+        background: none;
+    }
+
+    .ako_ste_propustili_container {
+        width: 200%;
+    }
+
+    .ako_ste_propustili_slike {
+        gap: 20px;
+    }
+
+    .ako_ste_propustili_tanka_linija {
+        width: 720px;
+    }
+
+    .ako_ste_propustili_deblja_linija {
+        width: 30%;
+    }
+
+    .ako_ste_propustili_background {
+        background: linear-gradient(232deg, #fdbd10 2.66%, #ee4423 72.13%);
+        width: 100%;
+    }
+
+    .s1, .s2, .s3, .s4, .s5 {
+        width: 275px;
+    }
+
+    .tekst_s1 p, .tekst_s2 p, .tekst_s3 p, .tekst_s4 p, .tekst_s5 p {
+        top: 51%;
+    }
+
+    .horoskop {
+        overflow: hidden;
+        width: 720px;
+        margin: 0 auto;
+    }
+
+    .horoskop_background {
+        background-color: white;
+        width: 100%;
+    }
+
+    .horoskop_container {
+        padding-bottom: 40px;
+    }
+
+    .horoskop_container h2 {
+        font-size: 21px;
+    }
+
+    .horoskop_znakovi {
+        padding: 15px 0;
+    }
+
+    .horoskop_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px;
+        display: flex;
+        margin-top: 15px;
+    }
+
+    .horoskop_deblja_linija {
+        background-color: #ee4423;
+        width: 30%;
+        height: 4px;
+    }
+
+    .igrasudbine_banner .img_1_is {
+        display: none;
+    }
+
+    .igrasudbine_banner .responsive_1_img_is {
+        display: block;
+        width: 100%;
+        height: 540px;
+        object-fit: cover;
+    }
+
+    .igrasudbine_banner_main {
+        width: 100%;
+        margin-left: 140px;
+        top: 150px;
+    }
+
+    /* 2. STRANA - EMISIJA */
+
+    .main_container_2 {
+        width: 720px;
+        padding-top: 130px;
+        padding-bottom: 60px;
+    }
+
+    .main_container_2 h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .emisije {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .emisija {
+        width: 235px;
+        margin-right: 0px;
+    }
+
+    /* 3. STRANA - FILM */
+
+    .main_container_3 {
+        width: 720px;
+        padding-top: 130px;
+        padding-bottom: 60px;
+    }
+
+    .main_container_3 h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .filmovi {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .film {
+        width: 235px;
+        margin-right: 0px;
+    }
+
+    /* 4. STRANA - SERIJA */
+
+    .main_container_4 {
+        width: 720px;
+        padding-top: 130px;
+        padding-bottom: 60px;
+    }
+
+    .main_container_4 h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .serije {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .serija {
+        width: 235px;
+        margin-right: 0px;
+    }
+
+    /* 5. STRANA - KONTAKT */
+
+    .kontakt_container {
+        width: 720px;
+        display: block;
+    }
+
+    .kontakt_info {
+        text-align: center;
+    }
+
+    .kontakt_forma {
+        width: 100%;
+    }
+
+    .kontakt_forma h1 {
+        font-size: 30px;
+        padding-top: 30px;
+        margin-bottom: 15px;
+        font-weight: 500;
+    }
+
+    form {
+        width: 92%;
+    }
+
+    .cetvrti_deo {
+        text-wrap: nowrap;
+    }
+
+    .peti_deo {
+        padding-bottom: 40px;
+    }
+
+    /* 6. STRANA - IMPRESUM */
+
+    .main_container_8 {
+        width: 720px;
+        padding-top: 100px;
+    }
+
+    .main_container_8 h1 {
+        font-size: 30px;
+        margin-bottom: 23px;
+    }
+
+    .main_container_8 p {
+        font-size: 16px;
+    }
+
+    /* 7. STRANA - SHOWBIZ */
+
+    .hr1, .hr2 {
+        display: block;
+        margin: 20px 0;
+    }
+
+    .hr2 {
+        width: 100%;
+    }
+
+    .main_showbizz {
+        width: 720px;
+        padding-top: 120px;
+    }
+
+    .main_showbizz h1 {
+        margin-bottom: 15px;
+        font-size: 27px;
+    }
+
+    .showbizz_1 {
+        gap: 22px;
+    } 
+
+    .showbizz_1 img {
+        width: 430px;
+        height: 300px;
+    }
+
+    .showbizz_1_tekst h2 {
+        font-size: 21px;
+    }
+
+    .showbizz_1_tekst p {
+        font-size: 13px;
+    }
+
+    .main_showbizz_container {
+        width: 720px;
+        display: grid;
+        justify-items: center;
+        gap: 50px;
+    }
+
+    .showbizz_container {
+        width: 720px;
+    }
+
+    .showbizz_2 img {
+        width: 200px;
+        height: 135px;
+    }
+
+    .showbizz_2 {
+        gap: 20px;
+        width: 720px;
+    }
+
+    .showbizz_2 a {
+        height: 135px;
+    }
+
+    .showbizz_2_tekst h4 {
+        font-size: 20px;
+        margin-top: 7px;
+    }
+
+    .paginacija {
+        width: 720px;
+    }
+
+    .horoskop_oglas_container {
+        width: 300px;
+        margin-bottom: 20px;
+    }
+
+    .horoskop_oglas_hr {
+        display: block;
+    }
+
+    /* 8. STRANA - NAJAVA */
+
+    .main_7 {
+        width: 720px;
+        padding-top: 120px;
+    }
+
+    .main_7 h1 {
+        margin-bottom: 15px;
+        font-size: 27px;
+    }
+
+    .najava_1 {
+        gap: 22px;
+    }
+
+    .najava_1 img {
+        width: 430px;
+        height: 300px;
+    }
+
+    .najava_1_tekst h2 {
+        font-size: 21px;
+    }
+
+    .najava_1_tekst p {
+        font-size: 13px;
+    }
+
+    .main_najava_container {
+        width: 720px;
+        display: grid;
+        justify-items: center;
+        gap: 50px;
+    }
+
+    .najava_container {
+        width: 720px;
+    }
+
+    .najava_2 img {
+        width: 200px;
+        height: 135px;
+    }
+
+    .najava_2 {
+        gap: 20px;
+        width: 720px;
+    }
+
+    .najava_2 a {
+        height: 135px;
+    }
+
+    .najava_2_tekst h4 {
+        font-size: 20px;
+        margin-top: 7px;
+    }
+
+    /* 9. STRANA - MASTERCHEF RECEPTI */
+
+    .main_recepti {
+        width: 720px;
+        padding-top: 120px;
+    }
+
+    .main_recepti h1 {
+        font-size: 27px;
+        margin-bottom: 15px;
+    }
+
+    .recept_1 {
+        gap: 22px;
+    }
+
+    .recept_1 img {
+        width: 430px;
+        height: 300px;
+    }
+
+    .recept_1_tekst h2 {
+        font-size: 21px;
+    }
+
+    .recept_1_tekst p {
+        font-size: 13px;
+    }
+
+    .main_recepti_container {
+        width: 720px;
+        display: grid;
+        justify-items: center;
+        gap: 50px;
+    }
+
+    .recepti_container {
+        width: 720px;
+    }
+
+    .recept_2 img {
+        width: 200px;
+        height: 135px;
+    }
+
+    .recept_2 {
+        gap: 20px;
+        width: 720px;
+    }
+
+    .recept_2 a {
+        height: 135px;
+    }
+
+    .recept_2_tekst h4 {
+        font-size: 20px;
+        margin-top: 7px;
+    }
+
+    /* 10. STRANA - HOROSKOP */
+
+    .main_9 {
+        padding-top: 120px;
+    }
+
+    .gore_container {
+        width: 720px;
+    }
+
+    .gore_container h1 {
+        font-size: 28px;
+        margin-bottom: 24px;
+        width: 720px;
+    }
+
+    .gore_menu {
+        width: 100%;
+    }
+
+    .gore_menu img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .gore_menu ul {
+        height: 60px;
+        align-self: center;
+    }
+
+    .gore_menu li {
+        padding: 0px 14px;
+    }
+
+    .gore_menu a {
+        font-size: 15px;
+    }
+
+    .gore_container p {
+        width: 720px;
+        margin-bottom: 80px;
+    }
+
+    .centar_container {
+        margin-bottom: 30px;
+    }
+
+    .centar_menu {
+        width: 720px;
+        overflow: hidden;
+        padding-top: 40px;
+        padding-bottom: 50px;
+    }
+
+    .centar_menu h2 {
+        font-size: 21px;
+        margin-bottom: 24px;
+    }
+
+    .znakovi {
+        gap: 40px;
+        padding-left: 0;
+    }
+
+    .dole_container {
+        width: 720px;
+    }
+
+    .dole_naslov {
+        width: 720px;
+    }
+
+    .dole_naslov h2 {
+        font-size: 21px;
+    }
+
+    .astro_container_1 {
+        width: 720px;
+    }
+
+    .astro_1 img {
+        width: 470px;
+        height: 315px;
+    }
+
+    .astro_1 h4 {
+        font-size: 21px;
+        width: 470px;
+    }
+
+    .astro_1 p {
+        top: 57%;
+    }
+
+    .astro_2 img, .astro_3 img {
+        width: 224px;
+        height: 150px;
+    }
+
+    .p_astro1 {
+        top: 50%;
+    }
+
+    .p_astro2 {
+        top: 61%;
+    }
+
+    .astro_2 h4, .astro_3 h4 {
+        width: 224px;
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .astro_container_3 {
+        width: 720px;
+    }
+
+    .astro_3 p {
+        top: 41%;
+    }
+
+    /* 12. STRANA - VIDEO */
+
+    .video_vesti_container {
+        padding-top: 120px;
+        padding-bottom: 40px;
+    }
+
+    .video_vesti {
+        width: 720px;
+    }
+
+    .video_vesti_naslov h2 {
+        font-size: 28px;
+    }
+
+    .video_vesti_glavni {
+        gap: 22px;
+    }
+
+    .video_vesti_glavni img {
+        width: 430px;
+        height: 290px;
+    }
+
+    .video_vesti_glavni_tekst h3 {
+        font-size: 28px;
+    }
+
+    .video_vesti_ostali {
+        flex-wrap: wrap;
+        row-gap: 20px;
+    }
+
+    .video_vesti_2 img {
+        width: 348px;
+        height: 233px;
+    }
+
+    .video_vesti_ostali h4 {
+        margin-top: 13px;
+    }
+
+    .video_vesti_tekst p {
+        top: 62%;
+    }
+
+    .video_vesti_tekst .video_p {
+        top: 73%;
+    }
+
+    .igra_sudbine_video_container {
+        width: 720px;
+        overflow: hidden;
+        padding: 50px 0;
+    }
+
+    .igra_sudbine_video_naslov h2 {
+        font-size: 21px;
+    }
+
+    .igra_sudbine_videi {
+        gap: 20px;
+    }
+
+    .igra_sudbine_video img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .igra_sudbine_video_tekst p {
+        top: 73%;
+    }
+
+    .is_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+        margin-top: 23px;
+    }
+
+    .is_debela_linija {
+        background-color: #ee4423;
+        width: 82%;
+        height: 4px;
+    }
+
+    .jutro_video_container {
+        width: 720px;
+        overflow: hidden;
+        padding: 50px 0;
+    }
+
+    .jutro_video_naslov h2 {
+        font-size: 21px;
+    }
+
+    .jutro_videi {
+        gap: 20px;
+    }
+
+    .jutro_video img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .jutro_video_tekst p {
+        top: 60%;
+    }
+
+    .jutro_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+        margin-top: 23px;
+    }
+
+    .jutro_debela_linija {
+        background-color: #ee4423;
+        width: 60%;
+        height: 4px;
+    }
+
+    .masterchef_video_container {
+        width: 720px;
+        overflow: hidden;
+        padding: 50px 0;
+    }
+
+    .masterchef_video_naslov h2 {
+        font-size: 21px;
+    }
+
+    .masterchef_videi {
+        gap: 20px;
+    }
+
+    .masterchef_video img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .masterchef_video_tekst p {
+        top: 65%;
+    }
+
+    .mc_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+        margin-top: 23px;
+    }
+
+    .mc_debela_linija {
+        background-color: #ee4423;
+        width: 82%;
+        height: 4px;
+    }
+
+    .izdaja_video_container {
+        width: 720px;
+        overflow: hidden;
+        padding: 50px 0;
+    }
+
+    .izdaja_video_naslov h2 {
+        font-size: 21px;
+    }
+
+    .izdaja_videi {
+        gap: 20px;
+    }
+
+    .izdaja_video img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .izdaja_video_tekst p {
+        top: 72%;
+    }
+
+    .izdaja_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+        margin-top: 23px;
+    }
+
+    .izdaja_debela_linija {
+        background-color: #ee4423;
+        width: 60%;
+        height: 4px;
+    }
+
+    .exkluziv_video_container {
+        width: 720px;
+        overflow: hidden;
+        padding: 50px 0;
+    }
+
+    .exkluziv_video_naslov h2 {
+        font-size: 21px;
+    }
+
+    .exkluziv_videi {
+        gap: 20px;
+    }
+
+    .exkluziv_video img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .exkluziv_video_tekst p {
+        top: 65%;
+    }
+
+    .exkluziv_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+        margin-top: 23px;
+    }
+
+    .exkluziv_debela_linija {
+        background-color: #ee4423;
+        width: 82%;
+        height: 4px;
+    }
+
+    /* 13. STRANA - VESTI */
+
+    .vesti_container_1 {
+        width: 720px;
+        padding-top: 120px;
+    }
+
+    .glavna_vest {
+        gap: 22px;
+    }
+
+    .glavna_vest img {
+        width: 430px;
+        height: 290px;
+    }
+
+    .glavna_vest_tekst h2 {
+        font-size: 26px;
+    }
+
+    .glavna_vest_tekst p {
+        font-size: 14px;
+    }
+
+    .ostale_vesti {
+        flex-wrap: wrap;
+        row-gap: 45px;
+    }
+
+    .vest {
+        width: 348px;
+    }
+
+    .vest img {
+        height: 233px;
+    }
+
+    .vest h5 {
+        margin-top: 13px;
+    }
+
+    .vest p {
+        top: 65%;
+    }
+
+    .vesti_container_2 {
+        margin-bottom: 30px;
+    }
+
+    .vesti_zanimljivosti {
+        width: 720px;
+        padding: 30px 0;
+    }
+
+    .vesti_zanimljivosti_naslov h3 {
+        font-size: 21px;
+    }
+
+    .vesti_zanimljivosti_slika img, .vesti_zanimljivosti_slika_1 img {
+        width: 224px;
+        height: 150px;
+    }
+
+    .vesti_zanimljivosti_slika p, .vesti_zanimljivosti_slika_1 p {
+        top: 42%;
+    }
+
+    .vesti_zanimljivosti_slika h5, .vesti_zanimljivosti_slika_1 h5 {
+        width: 224px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .vesti_container_3 {
+        width: 720px;
+        padding-bottom: 30px;
+    }
+
+    .showbiz_vesti {
+        width: 720px;
+    }
+
+    .showbiz_vesti_naslov h3 {
+        font-size: 21px;
+    }
+
+    .glavna_showbiz_vest img {
+        width: 471px;
+        height: 315px;
+    }
+
+    .glavna_showbiz_vest p {
+        top: 55%;
+    }
+
+    .glavna_showbiz_vest h4 {
+        font-size: 21px;
+    }
+
+    .showbiz_vest_2 img, .showbiz_vest_3 img {
+        width: 224px;
+        height: 150px;
+    }
+
+    .showbiz_vest_2 h5, .showbiz_vest_3 h5 {
+        width: 224px;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .showbiz_vest_2 .p1_showbiz {
+        top: 58%;
+    }
+
+    .showbiz_vest_2 .p2_showbiz {
+        top: 49%;
+    }
+
+    .showbiz_vest_3 p {
+        top: 46%;
+    }
+
+    .ako_ste_propustili_vesti_container {
+        width: 720px;
+        overflow: hidden;
+        padding-top: 20px;
+        height: 420px;
+    }
+
+    .ako_ste_propustili_vesti_container h3 {
+        font-size: 21px;
+    }
+
+    .ako_ste_propustili_slika {
+        width: 274px;
+    }
+
+    .ako_ste_propustili_vesti_slike {
+        gap: 20px;
+    }
+
+    .ako_ste_propustili_slika img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .ako_ste_propustili_slika h5 {
+        width: 274px;
+        margin-bottom: 30px;
+    }
+
+    .ako_ste_propustili_tekst p {
+        top: 55%;
+    }
+
+    .vesti_container_5, .vesti_container_8 {
+        width: 720px;
+        padding-bottom: 30px;
+        margin-top: -30px;
+    }
+
+    .info_zivot_astro hr, .ljubav_zdravlje_dom hr {
+        display: block;
+        width: 229.33px;
+    }
+
+    .info_1 img, .zivot_1 img, .astro_vesti_1 img, .ljubav_1 img, .zdravlje_1 img, .dom_1 img {
+        width: 229.33px;
+        height: 150px;
+    }
+
+    .info, .astro_vesti, .zivot, .ljubav, .zdravlje, .dom {
+        width: 229.33px;
+    }
+
+    .info_naslov h4, .astro_vesti_naslov h4, .zivot_naslov h4, .ljubav_naslov h4, .zdravlje_naslov h4, .dom_naslov h4 {
+        font-size: 21px;
+        width: 229.33px;
+    }
+
+    .info_naslov p, .astro_vesti_naslov p, .zivot_naslov p, .ljubav_naslov p, .zdravlje_naslov p, .dom_naslov p {
+        font-size: 14px;
+    }
+
+    .info_1 h5, .astro_vesti_1 h5, .zivot_1 h5, .ljubav_1 h5, .zdravlje_1 h5, .dom_1 h5 {
+        font-size: 15px;
+        width: 229.33px;
+        height: 90px;
+        overflow: hidden;
+    }
+
+    .info_1 p, .astro_vesti_1 p, .zivot_1 p, .ljubav_1 p, .zdravlje_1 p, .dom_1 p {
+        top: 46%;
+    }
+
+    .info_1 h4, .astro_vesti_1 h4, .zivot_1 h4, .ljubav_1 h4, .zdravlje_1 h4, .dom_1 h4  {
+        width: 229.33px;
+        overflow: hidden;
+        font-size: 16px;
+    }
+
+    .info_2, .info_3, .astro_vesti_2, .astro_vesti_3, .zivot_2, .zivot_3, .ljubav_2, .ljubav_3, .zdravlje_2, .zdravlje_3, .dom_2, .dom_3 {
+        width: 229.33px;
+        height: 115px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        overflow: hidden;
+    }
+
+    .info_2 img, .info_3 img, .astro_vesti_2 img, .astro_vesti_3 img, .zivot_2 img, .zivot_3 img, .ljubav_2 img, .ljubav_3 img, .zdravlje_2 img, .zdravlje_3 img, .dom_2 img, .dom_3 img {
+        width: 105px;
+        height: 105px;
+        border-radius: 2%;
+    }
+
+    .horoskop_vesti {
+        width: 720px;
+        padding-top: 43px;
+        padding-bottom: 56px;
+        overflow: hidden;
+    }
+
+    .horoskop_vesti h2 {
+        font-size: 21px;
+    }
+
+    .masterchef_banner img {
+        display: none;
+    }
+
+    .masterchef_banner .mc_vesti_responsive_992 {
+        display: block;
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    .b92_container {
+        width: 720px;
+        padding: 30px 0;
+    }
+
+    .b92_vesti {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    /* 14. STRANA - MASTERCHEF EMISIJA */
+
+    .masterchef_naslovna img {
+        height: 1167px;
+        object-fit: cover;
+    }
+
+    .masterchef_naslovna_container {
+        padding-left: 20px;
+    }
+
+    .masterchef_naslov {
+        top: 76%;
+        width: 100%;
+    }
+
+    .p1 {
+        font-size: 16px;
+    }
+
+    .masterchef_main {
+        width: 720px;
+    }
+
+    .menu {
+        padding: 30px 0;
+        margin-bottom: 15px;
+    }
+
+    .menu a {
+        margin-right: 20px;
+        font-size: 14px;
+    }
+
+    .procitaj_naslov h4 {
+        font-size: 21px;
+    }
+
+    .procitaj_slike {
+        flex-wrap: wrap;
+    }
+
+    .procitaj_slika {
+        width: 348px;
+    }
+
+    .procitaj_slika img {
+        width: 348px;
+        height: 233px;
+    }
+
+    .procitaj_tekst p {
+        top: 30%;
+        display: block;
+    }
+
+    .procitaj_tekst h5 {
+        width: 348px;
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+
+    .gledaj_naslov h4 {
+        font-size: 21px;
+    }
+
+    .gledaj_slike {
+        gap: 20px;
+        overflow: hidden;
+    }
+
+    .gledaj_slika {
+        width: 274px;
+        height: 270px;
+    }
+
+    .gledaj_slika img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .gledaj_tekst p {
+        top: 62%;
+    }
+
+    .gledaj_tekst h5 {
+        width: 274px;
+        margin-top: 13px;
+        margin-bottom: 20px;
+    }
+
+    .gledaj_tanka_linija {
+        background-color: #ee4423;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        height: 1px; 
+        display: flex;
+    }
+
+    .gledaj_deblja_linija {
+        background-color: #ee4423;
+        width: 60%;
+        height: 4px;
+    }
+
+    .najave_naslov h4 {
+        font-size: 21px;
+    }
+
+    .najave_slike {
+        flex-wrap: wrap;
+    }
+
+    .najave_slika {
+        width: 348px;
+    }
+
+    .najave_slika img {
+        width: 348px;
+        height: 233px;
+    }
+
+    .najave_tekst p {
+        top: 28%;
+    }
+
+    .najave_tekst .najava_p {
+        display: block;
+    }
+
+    .najave_tekst h5 {
+        width: 348px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .sudije {
+        margin-top: 100px;
+    }
+
+    .sudija {
+        padding: 0 51.5px;
+    }
+
+    .sudija h5 {
+        text-wrap: nowrap;
+        font-size: 16px;
+    }
+
+    .sudija img {
+        width: 138.31px;
+        height: 138.31px;
+    }
+
+    .sudija p {
+        font-size: 12px;
+    }
+
+    .mozda_vas_zanima h4 {
+        font-size: 21px;
+    }
+
+    .mozda_vas_zanima_slike {
+        overflow: hidden;
+        flex-wrap: nowrap;
+        gap: 7px;
+    }
+
+    .mozda_vas_zanima_slike img {
+        width: 173.5px;
+        height: 258px;
+    }
+
+    /* 15. STRANA - O EMISIJI MASTERCHEF */
+
+    .o_emisiji_masterchef {
+        gap: 20px;
+        margin-bottom: 100px;
+    }
+
+    .o_emisiji_logo img {
+        width: 180px;
+    }
+
+    .o_emisiji_tekst h3 {
+        font-size: 21px;
+    }
+
+    .o_emisiji_tekst p {
+        font-size: 14px;
+    }
+
+    .o_emisiji_tekst img {
+        width: 518px;
+    }
+
+    .playbutton3, .playbutton1, .playbutton2 {
+        display: none;
+    }
+
+    /* 16. STRANA - IGRA SUDBINE */
+
+    .igra_sudbine_naslovna img {
+        height: 1167px;
+        object-fit: cover;
+    }
+
+    .igra_sudbine_naslovna_container {
+        width: 100%;
+    }
+
+    .igra_sudbine_naslov {
+        width: 100%;
+        top: 76%;
+        padding-left: 20px;
+    }
+
+    .p1_igra_sudbine {
+        font-size: 16px;
+    }
+
+    .main_igra_sudbine_container {
+        width: 720px;
+    }
+
+    .igra_sudbine_menu {
+        padding: 30px 0;
+    }
+
+    .igra_sudbine_menu a {
+        font-size: 14px;
+        margin-right: 20px;
+    }
+
+    .igra_sudbine_procitaj_naslov h4, .igra_sudbine_gledaj_naslov h4, .igra_sudbine_najave_naslov h4 {
+        font-size: 21px;
+    }
+
+    .igra_sudbine_procitaj_slike, .igra_sudbine_najave_slike {
+        flex-wrap: wrap;
+    }
+
+    .igra_sudbine_procitaj_slika, .igra_sudbine_najave_slika {
+        width: 348px;
+    }
+
+    .igra_sudbine_procitaj_slika img, .igra_sudbine_najave_slika img {
+        width: 348px;
+        height: 233px;
+    }
+
+    .igra_sudbine_procitaj_tekst p, .igra_sudbine_najave_tekst p {
+        top: 29%;
+    }
+
+    .igra_sudbine_procitaj_tekst h5, .igra_sudbine_najave_tekst h5 {
+        width: 348px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .igra_sudbine_gledaj_slike {
+        overflow: hidden;
+        gap: 20px;
+    }
+
+    .igra_sudbine_gledaj_slika {
+        width: 274px;
+    }
+
+    .igra_sudbine_gledaj_slika img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .igra_sudbine_gledaj_tekst h5 {
+        width: 274px;
+        margin-top: 10px;
+    }
+
+    .igra_sudbine_gledaj_tekst p {
+        top: 74%;
+    }
+
+    .igra_sudbine_gledaj_container .is_debela_linija {
+        width: 60%;
+    }
+
+    .igra_sudbine_gledaj_container .is_tanka_linija {
+        margin-bottom: 50px;
+    }
+
+    .o_seriji {
+        margin-bottom: 100px;
+    }
+
+    .igra_sudbine_mozda_vas_zanima {
+        padding-bottom: 100px;
+    }
+
+    .igra_sudbine_mozda_vas_zanima h4 {
+        font-size: 21px;
+    }
+
+    .igra_sudbine_mozda_vas_zanima_slike {
+        flex-wrap: nowrap;
+        width: 720px;
+        overflow: hidden;
+        gap: 7px;
+    }
+
+    .igra_sudbine_mozda_vas_zanima_slike img {
+        width: 173px;
+        height: 258px;
+    }
+
+    .igra_sudbine_epizode {
+        display: flex;
+        justify-content: space-between;
+        overflow: hidden;
+        gap: 20px;
+    }
+
+    .igra_sudbine_epizode_container {
+        margin-bottom: 50px;
+    }
+
+    .igra_sudbine_epizode_naslov h4 {
+        font-size: 21px;
+    }
+
+    .igra_sudbine_epizode_glavna {
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .igra_sudbine_epizode_glavna img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .epizode_glavna_tekst {
+        padding: 0;
+        margin-top: -22px;
+    }
+
+    .epizode_glavna_tekst h5 {
+        font-size: 16px;
+        width: 274px;
+        font-weight: 600;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+    .epizode_glavna_tekst p {
+        display: none;
+    }
+
+    .epizoda {
+        width: 274px;
+    }
+
+    .epizoda img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .epizoda_tekst {
+        width: 274px;
+    }
+
+    .epizoda_tekst h5 {
+        font-size: 16px;
+        width: 274px;
+        margin-top: 10px;
+    }
+
+    .epizoda_tekst p {
+        top: 61%;
+    }
+
+    .igra_sudbine_ostale_epizode {
+        gap: 20px;
+    }
+
+    .igra_sudbine_epizode_container .is_debela_linija {
+        width: 50%;
+    }
+
+    /* REKLAME */
+
+    .reklame {
+        width: 720px;
+    }
+
+    .reklame_naslov {
+        width: 720px;
+        margin: 0 auto;
+    }
+
+    .reklame_container {
+        padding: 0;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+    }
+
+    .reklame hr {
+        display: block;
+    }
+
+    /* FOOTER */
+
+    .footer_container {
+        width: 100%;
+    }
+
+    .gornji_footer {
+        display: grid;
+        justify-content: center;
+        gap: 0;
+    }
+
+    .footer_logo {
+        justify-self: center;
+        margin-bottom: 40px;
+    }
+
+    .footer_logo img {
+        margin-bottom: 0;
+        width: 90px;
+        height: 50px;
+    }
+
+    .footer_navigacija_container {
+        padding-left: 17px;
+        padding-right: 120px;
+    }
+
+    .footer_navigacija_container a {
+        font-size: 12px;
+    }
+
+    hr {
+        display: none;
+    }
+
+    .footer_responsive_hr {
+        display: block;
+        border: none;
+        height: 1px;
+        background-color: white;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+
+    /* HEADER */
+
+    .header_main {
+        width: 100%;
+        padding: 0 11px;
+    }
+
+    .menu_dropdown {
+        width: 100%;
+    }
+
+    /* 1. STRANA - POCETNA */
+
+    .social_box_container {
+        right: 11px;
+    }
+
+    .drustvene_mreze img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .social_box {
+        padding: 4px 7px;
+    }
+
+    .naslovna {
+        width: 100%;
+    }
+
+    .naslov h2 {
+        font-size: 20px;
+    }
+
+    .najnovije, .ako_ste_propustili {
+        width: 100%;
+        padding: 0 11px;
+    }
+
+    .najnovije_container, .ako_ste_propustili_container {
+        width: 100%;
+    }
+
+    .najnovije_slike, .ako_ste_propustili_slike {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .najnovije_slike img, .ako_ste_propustili_slike img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .tanka_linija, .ako_ste_propustili_tanka_linija {
+        width: 100%;
+    }
+
+    .masterchef_banner_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .masterchef_banner_main {
+        margin-left: 25px;
+        margin-right: 25px;
+        top: 300px;
+    }
+
+    .masterchef_banner_main p {
+        font-size: 14px;
+        width: 90%;
+        max-height: 60px;
+        overflow-y: hidden;
+    }
+
+    .horoskop {
+        width: 100%;
+    }
+
+    .horoskop_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .horoskop_znakovi {
+        width: 100%;
+        overflow: hidden;
+        gap: 42px;
+    }
+
+    .igrasudbine_banner_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .igrasudbine_banner_main {
+        margin-left: 25px;
+        margin-right: 25px;
+        top: 30px;
+    }
+
+    .igrasudbine_banner_main p {
+        font-size: 14px;
+        width: 90%;
+        max-height: 400px;
+        overflow-y: hidden;
+    }
+
+    /* 2. STRANA - EMISIJA */
+
+    .main_container_2 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .emisije {
+        grid-template-columns: repeat(2, 1fr);
+        align-content: space-between;
+        column-gap: 20px;
+    }
+
+    .emisija {
+        width: 100%;
+    }
+
+    /* 3. STRANA - FILM */
+
+    .main_container_3 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .filmovi {
+        grid-template-columns: repeat(2, 1fr);
+        align-content: space-between;
+        column-gap: 20px;
+    }
+
+    .film {
+        width: 100%;
+    }
+
+    /* 4. STRANA - SERIJA */
+
+    .main_container_4 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .serije {
+        grid-template-columns: repeat(2, 1fr);
+        align-content: space-between;
+        column-gap: 20px;
+    }
+
+    .serija {
+        width: 100%;
+    }
+
+    /* 5. STRANA - KONTAKT */
+
+    .kontakt_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    /* 6. STRANA - IMPRESUM */
+
+    .main_container_8 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    /* 7. STRANA - SHOWBIZ */
+
+    .main_showbizz {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .main_showbizz_container {
+        width: 100%;
+        gap: 0;
+    }
+
+    .showbizz_container {
+        width: 100%;
+    }
+
+    .showbizz_container .hr2 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    } 
+
+    .showbizz_1 {
+        display: block;
+        width: 100%;
+    }
+
+    .showbizz_1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .showbizz_1_tekst {
+        padding-top: 0;
+        margin-top: -24px;
+    }
+
+    .showbizz_1_tekst h2 {
+        margin-top: 10px;
+    }
+
+    .showbizz_1_tekst p {
+        display: none;
+    }
+
+    .showbizz_2 {
+        padding-right: 0;
+        height: 105px;
+        width: 100%;
+        overflow-y: hidden;
+    }
+
+    .showbizz_2 a {
+        height: 105px;
+    }
+
+    .showbizz_2 img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .showbizz_2_tekst h4 {
+        font-size: 16px;
+    }
+
+    .paginacija {
+        width: 100%;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    /* 8. STRANA - NAJAVA */
+
+    .main_7 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .main_najava_container {
+        width: 100%;
+        gap: 0;
+    }
+
+    .najava_container {
+        width: 100%;
+    }
+
+    .najava_container .hr2 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    } 
+
+    .najava_1 {
+        display: block;
+        width: 100%;
+    }
+
+    .najava_1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .najava_1_tekst {
+        padding-top: 0;
+        margin-top: -24px;
+    }
+
+    .najava_1_tekst h2 {
+        margin-top: 10px;
+    }
+
+    .najava_1_tekst p {
+        display: none;
+    }
+
+    .main_najava_container {
+        gap: 0;
+    }
+
+    .najava_2 {
+        padding-right: 0;
+        height: 105px;
+        width: 100%;
+        overflow-y: hidden;
+    }
+
+    .najava_2 a {
+        height: 105px;
+    }
+
+    .najava_2 img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .najava_2_tekst h4 {
+        font-size: 16px;
+    }
+
+    /* 9. STRANA - MASTERCHEF RECEPTI */
+
+    .main_recepti {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .main_recepti_container {
+        width: 100%;
+        gap: 0;
+    }
+
+    .recepti_container {
+        width: 100%;
+    }
+
+    .recepti_container .hr2 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    } 
+
+    .recept_1 {
+        display: block;
+        width: 100%;
+    }
+
+    .recept_1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .recept_1_tekst {
+        padding-top: 0;
+        margin-top: -24px;
+    }
+
+    .recept_1_tekst h2 {
+        margin-top: 10px;
+    }
+
+    .recept_1_tekst p {
+        display: none;
+    }
+
+    .main_recepti_container {
+        gap: 0;
+    }
+
+    .recept_2 {
+        padding-right: 0;
+        height: 105px;
+        width: 100%;
+        overflow-y: hidden;
+    }
+
+    .recept_2 a {
+        height: 105px;
+    }
+
+    .recept_2 img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .recept_2_tekst h4 {
+        font-size: 16px;
+    }
+
+    /* 10. STRANA - HOROSKOP */
+
+    .gore_container {
+        width: 100%;
+        padding: 0 11px;
+    }
+
+    .gore_container h1 {
+        width: 100%;
+    }
+
+    .gore_menu ul {
+        height: 100%;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        padding: 5px;
+    }
+
+    .gore_menu li {
+        padding: 5px 20%;
+        text-wrap: wrap;
+    }
+
+    .gore_container p {
+        width: 100%;
+    }
+
+    .centar_menu {
+        width: 100%;
+        padding-right: 11px;
+        padding-left: 11px;
+    }
+
+    .centar_menu .horoskop_deblja_linija {
+        width: 55%;
+    }
+
+    .znakovi {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    /* .dole_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .dole_naslov {
+        width: 100%;
+    }
+
+    .astro_container_1 {
+        display: block;
+        width: 100%;
+    }
+
+    .astro_1 {
+        width: 100%;
+    }
+
+    .astro_1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .astro_1 p {
+        top: 83%;
+    }
+
+    .astro_1 h4 {
+        margin-top: 10px;
+        width: 100%;
+        height: 62px;
+        overflow: hidden;
+    }
+
+    .astro_2 img, .astro_3 img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .astro_2 a {
+        display: flex;
+    }
+
+    .astro_2_tekst {
+        display: block;
+    }
+
+    .astro_2 h4 {
+        width: 100%;
+        
+    }
+
+    .astro_2 .p_astro1 {
+        
+    } */
+
+    .dole_container {
+        display: none;
+    }
+
+    /* 12. STRANA - O EMISIJI MASTERCHEF */
+
+    .masterchef_naslov {
+        top: 76%;
+    }
+
+    .p1, .p1_igra_sudbine {
+        font-size: 13px;
+        height: 80px;
+        overflow: hidden;
+    }
+
+    .p2, .p2_igra_sudbine {
+        height: 83px;
+        overflow: hidden;
+    }
+
+    .masterchef_main, .main_igra_sudbine_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .menu a, .igra_sudbine_menu a {
+        font-size: 13px;
+        margin-right: 13px;
+    }
+
+    .o_emisiji_logo {
+        display: none;
+    }
+
+    .o_emisiji_tekst img {
+        width: 100%;
+    }
+
+    .mozda_vas_zanima {
+        padding-bottom: 70px;
+    }
+
+    .mozda_vas_zanima_slike {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .mozda_vas_zanima_slike img {
+        width: 235px;
+        height: 343px;
+    }
+
+    /* 13. STRANA - VIDEO */
+
+    .video_vesti_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .video_vesti {
+        width: 100%;
+        margin: 0;
+    }
+
+    .video_vesti_glavni {
+        display: block;
+        gap: 0;
+    }
+
+    .video_vesti_naslov h2 {
+        margin-bottom: 15px;
+    }
+
+    .video_vesti_glavni img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .video_vesti_glavni_tekst {
+        margin-top: -31px;
+    }
+
+    .video_vesti_ostali {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-content: space-between;
+        gap: 10px;
+    }
+
+    .video_vesti_2 {
+        width: 100%;
+        height: 100%;
+    }
+
+    .video_vesti_2 img {
+        width: 100%;
+    }
+
+    .video_vesti_tekst {
+        margin-top: -23px;
+    }
+
+    .video_vesti_tekst h4 {
+        width: 100%;
+        font-size: 14px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .video_vesti_tekst p {
+        top: none;
+        position: relative;
+        width: 61px;
+    }
+
+    .igra_sudbine_video_container, .masterchef_video_container, .exkluziv_video_container, .izdaja_video_container, .jutro_video_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .igra_sudbine_videi, .jutro_videi, .masterchef_videi, .izdaja_videi, .exkluziv_videi {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    /* 14. I 15. STRANA - MASTERCHEF I IGRA SUDBINE */
+
+    .procitaj_naslov a, .najave_naslov a, .igra_sudbine_procitaj_naslov a, .igra_sudbine_najave_naslov a {
+        display: none;
+    }
+
+    .procitaj_slike, .najave_slike, .igra_sudbine_procitaj_slike, .igra_sudbine_najave_slike {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        width: 100%;
+    }
+
+    .procitaj_slika, .najave_slika, .igra_sudbine_procitaj_slika, .igra_sudbine_najave_slika {
+        width: 100%;
+    }
+
+    .procitaj_slika a, .najave_slika a, .igra_sudbine_procitaj_slika a, .igra_sudbine_najave_slika a {
+        display: flex;
+        gap: 20px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .procitaj_slika img, .najave_slika img, .igra_sudbine_procitaj_slika img, .igra_sudbine_najave_slika img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .procitaj_tekst h5, .najave_tekst h5, .igra_sudbine_procitaj_tekst h5, .igra_sudbine_najave_tekst h5 {
+        width: auto;
+        font-size: 15px;
+    }
+
+    .procitaj_tekst p, .najave_tekst p, .najave_tekst .najava_p, .igra_sudbine_procitaj_tekst p, .igra_sudbine_najave_tekst p {
+        display: none;
+    }
+
+    .procitaj_hr {
+        display: block;
+        border: none;
+        width: 100%;
+        height: 1px;
+        background-color: #fdbd10;
+    }
+
+    .pogledaj_sve, .pogledaj_sve_is {
+        display: block;
+        width: 100%;
+        margin-top: 20px;
+        padding: 14px;
+        font-size: 14px;
+        font-weight: 600;
+        border: 1px solid #ee4423;
+        text-align: center;
+    }
+
+    .pogledaj_sve a {
+        text-decoration: none;
+        color: white;
+    }
+
+    .pogledaj_sve_is a {
+        text-decoration: none;
+        color: #ee4423;
+    }
+
+    .sudije_main {
+        display: block;
+        text-align: center;
+    }
+
+    .sudija {
+        padding: 0;
+    }
+
+    .igra_sudbine_mozda_vas_zanima {
+        padding-bottom: 70px;
+    }
+
+    .igra_sudbine_mozda_vas_zanima_slike {
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .igra_sudbine_mozda_vas_zanima_slike img {
+        width: 235px;
+        height: 343px;
+    }
+
+    /* 16. STRANA - VESTI */
+
+    .vesti_container_1 {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .glavna_vest {
+        display: block;
+    }
+
+    .glavna_vest img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .glavna_vest_tekst {
+        margin-top: -23px;
+    }
+
+    .glavna_vest_tekst p {
+        display: none;
+    }
+
+    .ostale_vesti {
+        display: block;
+    }
+
+    .ostale_vesti .hr2 {
+        display: block;
+    }
+
+    .ostale_vesti .vest {
+        width: 100%;
+    }
+
+    .ostale_vesti .vest a {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .ostale_vesti .vest a p {
+        display: none;
+    }
+
+    .ostale_vesti .vest a h5 {
+        margin: 0;
+    }
+
+    .ostale_vesti .vest img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .vesti_zanimljivosti {
+        width: 100%;
+        padding-right: 11px;
+        padding-left: 11px;
+    }
+
+    .vesti_zanimljivosti_slike {
+        display: block;
+    }
+
+    .vesti_zanimljivosti_slike .hr2 {
+        display: block;
+    }
+
+    .vesti_zanimljivosti_slika img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .vesti_zanimljivosti_slika a {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .vesti_zanimljivosti_slika h5 {
+        width: 100%;
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .vesti_zanimljivosti_slika p {
+        display: none;
+    }
+
+    .vesti_zanimljivosti_slike .hr2 {
+        border: 0;
+        height: 1px;
+    }
+
+    .vesti_zanimljivosti_slika_1 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .vesti_zanimljivosti_slika_1 p {
+        display: none;
+    }
+
+    .vesti_zanimljivosti_slika_1 h5 {
+        width: 100%;
+        font-size: 22px;
+        margin-top: 10px;
+    }
+
+    .ako_ste_propustili_vesti_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .ako_ste_propustili_vesti_slike {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .ako_ste_propustili_vesti_slike img {
+        width: 274px;
+        height: 183px;
+    }
+
+    .horoskop_vesti {
+        width: 100%;
+        padding-right: 11px;
+        padding-left: 11px;
+    }
+
+    .b92_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .b92_vesti {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10;
+    }
+
+    .vest {
+        width: 100%;
+        height: 100%;
+    }
+
+    .vest p {
+        top: 217px;
+    }
+
+    /* REKLAME */
+
+    .reklame {
+        display: none;
+    }
+
+    /* FOOTER */
+
+    .footer_container {
+        width: 100%;
+        padding-left: 11px;
+        padding-right: 11px;  
+    }
+
+    .gornji_footer {
+        width: 100%;
+        display: block;
+    }
+
+    .footer_navigacija_container {
+        display: none;
+    }
+
+    .footer_navigacija_responsive {
+        display: flex;
+        width: 100%;
+        padding-left: 30px;
+    }
+
+    .footer_navigacija_1_responsive, .footer_navigacija_2_responsive {
+        width: 50%;
+    }
+
+    .footer_navigacija_1_responsive li, .footer_navigacija_2_responsive li {
+        list-style-type: none;
+        margin-bottom: 10px;
+    }
+
+    .footer_navigacija_1_responsive a, .footer_navigacija_2_responsive a {
+        text-decoration: none;
+        color: white;
+        font-size: 12px;
+    }
+}
+
